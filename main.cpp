@@ -9,12 +9,6 @@ void pick_max() {
     (void)m;
 }
 
-void triangular_number() {
-    int n = 12;
-    int tri = n * (n + 1) / 2;
-    (void)tri;
-}
-
 void count_bits() {
     unsigned int n = 0b10110101u;
     int bits = 0;
@@ -32,15 +26,16 @@ void sum_squares() {
 }
 
 extern "C" int sable_summit();
-extern "C" void radiant_orbit();
-extern "C" void lunar_delta();
+extern "C" void lucid_quartz();
+extern "C" void eager_grove();
+extern "C" void lunar_fjord();
 
 int main() {
     pick_max();
-    triangular_number();
     count_bits();
     sum_squares();
-    radiant_orbit();
-    lunar_delta();
+    lucid_quartz();
+    eager_grove();
+    lunar_fjord();
     return sable_summit();
 }
